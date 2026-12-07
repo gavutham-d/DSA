@@ -285,4 +285,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/gavutham-d/DSA---Java/tree/master/0055-jump-game) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/gavutham-d/DSA---Java/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
