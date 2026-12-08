@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/gavutham-d/DSA---Java/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/gavutham-d/DSA---Java/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gavutham-d/DSA---Java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/gavutham-d/DSA---Java/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/gavutham-d/DSA---Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2906-construct-product-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/2906-construct-product-matrix) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/gavutham-d/DSA---Java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/gavutham-d/DSA---Java/tree/master/0238-product-of-array-except-self) |
 | [1732-find-the-highest-altitude](https://github.com/gavutham-d/DSA---Java/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/gavutham-d/DSA---Java/tree/master/2256-minimum-average-difference) |
 | [2906-construct-product-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/2906-construct-product-matrix) |
 ## Two Pointers
 |  |
