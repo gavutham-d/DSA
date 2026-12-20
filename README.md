@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/gavutham-d/DSA---Java/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/gavutham-d/DSA---Java/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/gavutham-d/DSA---Java/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/gavutham-d/DSA---Java/tree/master/0039-combination-sum) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/gavutham-d/DSA---Java/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/gavutham-d/DSA---Java/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/gavutham-d/DSA---Java/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/gavutham-d/DSA---Java/tree/master/0125-valid-palindrome) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/gavutham-d/DSA---Java/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/gavutham-d/DSA---Java/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/gavutham-d/DSA---Java/tree/master/0179-largest-number) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/gavutham-d/DSA---Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
