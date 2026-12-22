@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/gavutham-d/DSA---Java/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0867-transpose-matrix) |
 | [0989-add-to-array-form-of-integer](https://github.com/gavutham-d/DSA---Java/tree/master/0989-add-to-array-form-of-integer) |
+| [0994-rotting-oranges](https://github.com/gavutham-d/DSA---Java/tree/master/0994-rotting-oranges) |
 | [1324-print-words-vertically](https://github.com/gavutham-d/DSA---Java/tree/master/1324-print-words-vertically) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/gavutham-d/DSA---Java/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/gavutham-d/DSA---Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/gavutham-d/DSA---Java/tree/master/0073-set-matrix-zeroes) |
 | [0832-flipping-an-image](https://github.com/gavutham-d/DSA---Java/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/gavutham-d/DSA---Java/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/gavutham-d/DSA---Java/tree/master/1572-matrix-diagonal-sum) |
 | [1861-rotating-the-box](https://github.com/gavutham-d/DSA---Java/tree/master/1861-rotating-the-box) |
 | [2906-construct-product-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/2906-construct-product-matrix) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/gavutham-d/DSA---Java/tree/master/0127-word-ladder) |
+| [0994-rotting-oranges](https://github.com/gavutham-d/DSA---Java/tree/master/0994-rotting-oranges) |
 ## Bidirectional Search
 |  |
 | ------- |
