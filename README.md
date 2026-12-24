@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/gavutham-d/DSA---Java/tree/master/0127-word-ladder) |
 | [0994-rotting-oranges](https://github.com/gavutham-d/DSA---Java/tree/master/0994-rotting-oranges) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/gavutham-d/DSA---Java/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -327,4 +328,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/gavutham-d/DSA---Java/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/gavutham-d/DSA---Java/tree/master/0046-permutations) |
+## Depth-First Search
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/gavutham-d/DSA---Java/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Union-Find
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/gavutham-d/DSA---Java/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Graph Theory
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/gavutham-d/DSA---Java/tree/master/1319-number-of-operations-to-make-network-connected) |
 <!---LeetCode Topics End-->
