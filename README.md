@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/gavutham-d/DSA---Java/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/gavutham-d/DSA---Java/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/gavutham-d/DSA---Java/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gavutham-d/DSA---Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gavutham-d/DSA---Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/gavutham-d/DSA---Java/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/gavutham-d/DSA---Java/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/gavutham-d/DSA---Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/gavutham-d/DSA---Java/tree/master/0287-find-the-duplicate-number) |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/gavutham-d/DSA---Java/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/gavutham-d/DSA---Java/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/gavutham-d/DSA---Java/tree/master/0078-subsets) |
 ## Depth-First Search
 |  |
 | ------- |
