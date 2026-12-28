@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gavutham-d/DSA---Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0493-reverse-pairs](https://github.com/gavutham-d/DSA---Java/tree/master/0493-reverse-pairs) |
+| [0498-diagonal-traverse](https://github.com/gavutham-d/DSA---Java/tree/master/0498-diagonal-traverse) |
 | [0540-single-element-in-a-sorted-array](https://github.com/gavutham-d/DSA---Java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gavutham-d/DSA---Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/gavutham-d/DSA---Java/tree/master/0645-set-mismatch) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/gavutham-d/DSA---Java/tree/master/0073-set-matrix-zeroes) |
+| [0498-diagonal-traverse](https://github.com/gavutham-d/DSA---Java/tree/master/0498-diagonal-traverse) |
 | [0832-flipping-an-image](https://github.com/gavutham-d/DSA---Java/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/gavutham-d/DSA---Java/tree/master/0994-rotting-oranges) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/gavutham-d/DSA---Java/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/gavutham-d/DSA---Java/tree/master/0412-fizz-buzz) |
+| [0498-diagonal-traverse](https://github.com/gavutham-d/DSA---Java/tree/master/0498-diagonal-traverse) |
 | [0657-robot-return-to-origin](https://github.com/gavutham-d/DSA---Java/tree/master/0657-robot-return-to-origin) |
 | [0832-flipping-an-image](https://github.com/gavutham-d/DSA---Java/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/gavutham-d/DSA---Java/tree/master/0867-transpose-matrix) |
